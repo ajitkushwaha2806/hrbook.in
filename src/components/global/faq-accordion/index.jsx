@@ -6,7 +6,7 @@ import { motion, AnimatePresence } from "framer-motion";
 
 function FAQItem({ question, answer, isOpen, onClick }) {
     return (
-        <div className="border border-neutral-200 dark:border-neutral-800 rounded-2xl bg-white/50 dark:bg-neutral-900/50 backdrop-blur-md overflow-hidden transition-all hover:shadow-md">
+        <div className="border border-neutral-200 dark:border-neutral-800 rounded-md bg-white/50 dark:bg-neutral-900/50 backdrop-blur-md overflow-hidden transition-all hover:shadow-md">
             <button
                 className="w-full px-6 py-5 text-left flex items-center justify-between gap-4 focus:outline-none"
                 onClick={onClick}
@@ -18,7 +18,7 @@ function FAQItem({ question, answer, isOpen, onClick }) {
                     animate={{ rotate: isOpen ? 180 : 0 }}
                     transition={{ duration: 0.2, ease: "easeInOut" }}
                     className={cn(
-                        "flex-shrink-0 w-8 h-8 rounded-full flex items-center justify-center transition-colors",
+                        "flex-shrink-0 w-8 h-8 rounded-md flex items-center justify-center transition-colors",
                         isOpen ? "bg-primary text-white" : "bg-neutral-100 dark:bg-neutral-800 text-neutral-500"
                     )}
                 >

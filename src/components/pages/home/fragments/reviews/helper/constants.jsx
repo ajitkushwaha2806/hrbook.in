@@ -1,23 +1,23 @@
 export const TESTIMONIALS = [
     {
         name: "Rahul Verma",
-        title: "Owner, The Spice Route",
+        title: "Head of Operations, Veloce Logistics",
         quote:
-            "Since we switched to GetRepeat, our table turnover time has improved by 20%. Customers love not having to wait for a waiter to place their order or pay the bill.",
+            "HRBook eliminated proxy punching across our 6 warehouses. Geo-fenced selfie check-ins and automated overtime calculation save our HR team 18 hours every month.",
         img: "/assets/reviews/client_rohit.png",
     },
     {
         name: "Priya Desai",
-        title: "Manager, Brew & Beans Cafe",
+        title: "HR Manager, FinEdge Solutions",
         quote:
-            "No app downloads needed! Our customers just scan and order. The repeat customer tracking is fantastic—we've seen a 30% increase in returning diners this month alone.",
+            "Running payroll used to take 3 days of Excel reconciliation. With HRBook, attendance, leaves, and PF/ESI deductions sync automatically — we close payroll in 10 minutes.",
         img: "/assets/reviews/client_anjali.png",
     },
     {
         name: "Arjun Singh",
-        title: "Founder, Burger Bros",
+        title: "Founder, UrbanBuild Retail",
         quote:
-            "Setting it up took less than a day. The digital menu is so easy to update, and our average order value has gone up because of the smart upsells during checkout.",
+            "Our store staff love the mobile app for leave requests and instant payslips, and managers can check live shift attendance across all outlets from one screen.",
         img: "/assets/reviews/client_karan.png",
     },
-]
+];

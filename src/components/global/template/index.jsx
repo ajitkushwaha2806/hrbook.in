@@ -3,25 +3,27 @@ import Head from "next/head";
 import { motion } from "framer-motion";
 import InfoCardGrid from "../info-card";
 import Button from "@/components/global/button";
-import { Highlighter } from "@/components/ui/highlighter";
+import { AccentText } from "@/components/ui/accent-text";
 import ContactCard from "@/components/global/contact-card";
 import SectionWrapper from "@/components/global/section-wrapper";
 
-const Template = ({ title = "", heading = "", description = "", ctaDescription = "", ctaLink = "#", ctaButton = "", infoData = [], contactData, GradText = true }) => {
-    const pageUrl = `${process.env.NEXT_PUBLIC_BASE_URL}${ctaLink || ""}`;
+const Template = ({ title = "", heading = "", description = "", ctaDescription = "", ctaLink = "#", ctaButton = "", infoData = [], contactData }) => {
+    const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://hrbook.in";
+    const appUrl = process.env.NEXT_PUBLIC_USER_APP_URL || "https://app.hrbook.in";
+    const pageUrl = `${baseUrl}${ctaLink || ""}`;
 
     return (
         <>
             <Head>
-                <title>{heading ? `${heading} | GetRepeat` : "GetRepeat"}</title>
-                <meta name="description" content={description || "GetRepeat - Smart restaurant QR ordering and automation."} />
+                <title>{heading ? `${heading} | HRBook.in` : "HRBook.in"}</title>
+                <meta name="description" content={description || "HRBook.in - Smart HR management, attendance tracking, and payroll automation."} />
                 <meta name="robots" content="index, follow" />
                 <link rel="canonical" href={pageUrl} />
-                <meta property="og:title" content={heading || "GetRepeat"} />
+                <meta property="og:title" content={heading || "HRBook.in"} />
                 <meta property="og:description" content={description} />
                 <meta property="og:url" content={pageUrl} />
                 <meta property="og:type" content="website" />
-                <meta property="og:image" content={`${process.env.NEXT_PUBLIC_USER_APP_URL}/logo.png`} />
+                <meta property="og:image" content={`${appUrl}/logo.png`} />
 
                 <script
                     type="application/ld+json"
@@ -29,7 +31,7 @@ const Template = ({ title = "", heading = "", description = "", ctaDescription =
                         __html: JSON.stringify({
                             "@context": "https://schema.org",
                             "@type": "WebPage",
-                            name: typeof heading === "string" ? heading : "GetRepeat",
+                            name: typeof heading === "string" ? heading : "HRBook.in",
                             url: pageUrl,
                             description: typeof description === "string" ? description : "",
                             inLanguage: "en",
@@ -43,10 +45,8 @@ const Template = ({ title = "", heading = "", description = "", ctaDescription =
                     title={
                         <>
                             {title && (
-                                <h1 className="text-4xl md:text-6xl font-extrabold text-neutral-800 text-white tracking-tight text-center">
-                                    <Highlighter action="highlight" color="var(--primary)">
-                                        <span className="relative z-10 px-2">{title}</span>
-                                    </Highlighter>
+                                <h1 className="text-4xl md:text-6xl font-extrabold text-neutral-900 dark:text-white tracking-tight text-center">
+                                    <AccentText>{title}</AccentText>
                                 </h1>
                             )}
                             {description && (
@@ -59,7 +59,7 @@ const Template = ({ title = "", heading = "", description = "", ctaDescription =
                 >
 
                     {ctaDescription && ctaButton && ctaLink && (
-                        <motion.div initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.6 }} className="mt-16 w-full rounded-2xl border border-neutral-200 dark:border-neutral-700 p-4 md:p-8 backdrop-blur-lg shadow-lg dark:shadow-black/20 bg-white/60 dark:bg-[#10101a]/70 transition-colors">
+                        <motion.div initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.6 }} className="mt-16 w-full rounded-md border border-neutral-200 dark:border-neutral-700 p-4 md:p-8 backdrop-blur-lg shadow-lg dark:shadow-black/20 bg-white/60 dark:bg-[#10101a]/70 transition-colors">
                             <div className="flex flex-col items-center md:flex-row justify-between gap-6">
                                 <div className="md:w-2/3">
                                     <p className="text-neutral-700 dark:text-neutral-300 text-md leading-relaxed">{ctaDescription}</p>

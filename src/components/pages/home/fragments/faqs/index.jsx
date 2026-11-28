@@ -4,7 +4,7 @@ import { ChevronDown } from "lucide-react";
 import { FAQS } from "./helpers/constants";
 import Title from "@/components/global/Title"
 import { AnimatePresence, motion } from "framer-motion";
-import { Highlighter } from "@/components/ui/highlighter";
+import { AccentText } from "@/components/ui/accent-text";
 import SectionWrapper from "@/components/global/section-wrapper";
 
 export default function Faqs() {
@@ -26,15 +26,8 @@ export default function Faqs() {
                 >
                     <Title
                         title={
-                            <span className="text-3xl md:text-6xl leading-tight inline-block">
-                                Frequently Asked <br />
-                                <span className="inline-block mt-2 md:mt-4">
-                                    <Highlighter action="highlight" color="var(--primary)">
-                                        <span className="text-white relative z-10 px-2 py-1">
-                                            Questions
-                                        </span>
-                                    </Highlighter>
-                                </span>
+                            <span className="text-3xl sm:text-4xl md:text-5xl leading-tight inline-block">
+                                Frequently Asked <AccentText>Questions</AccentText>
                             </span>
                         }
                         description=""

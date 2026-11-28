@@ -4,7 +4,7 @@ import { Star } from "lucide-react";
 import { motion } from "framer-motion";
 import Title from "@/components/global/Title";
 import { TESTIMONIALS } from "./helper/constants";
-import { Highlighter } from "@/components/ui/highlighter";
+import { AccentText } from "@/components/ui/accent-text";
 import SectionWrapper from "@/components/global/section-wrapper";
 
 const cardVariants = {
@@ -31,16 +31,11 @@ export default function Testimonials() {
             >
                 <Title
                     title={
-                        <span className="text-3xl md:text-6xl leading-tight inline-block">
-                            Our <br />
-                            <span className="inline-block mt-2 md:mt-4">
-                                <Highlighter action="highlight" color="var(--primary)">
-                                    <span className="text-white relative z-10 px-2 py-1">Customers</span>
-                                </Highlighter>
-                            </span>
+                        <span className="text-3xl sm:text-4xl md:text-5xl leading-tight inline-block">
+                            Our <AccentText>Customers</AccentText>
                         </span>
                     }
-                    description="800+ Restaurants already loved it "
+                    description="1,200+ HR & Operations teams trust HRBook.in"
                 />
             </motion.div >
         }>
@@ -54,7 +49,7 @@ export default function Testimonials() {
                         whileInView="visible"
                         viewport={{ once: true, margin: "200px" }}
                         variants={cardVariants}
-                        className="rounded-2xl border border-neutral-200 dark:border-neutral-700 p-4 md:p-8 backdrop-blur-lg shadow-lg dark:shadow-black/20 bg-white/60 dark:bg-[#10101a]/70 transition-colors"
+                        className="rounded-md border border-neutral-200 dark:border-neutral-800 p-5 sm:p-7 backdrop-blur-lg shadow-sm hover:shadow-lg dark:shadow-black/20 bg-white/70 dark:bg-[#10101a]/70 transition-all"
                     >
                         <div className="flex items-center gap-1 text-yellow-500 mb-3">
                             {[...Array(5)].map((_, idx) => (
@@ -70,7 +65,7 @@ export default function Testimonials() {
                                 alt={t.name}
                                 width={40}
                                 height={40}
-                                className="rounded-full object-cover border border-neutral-300 dark:border-neutral-600"
+                                className="rounded-md object-cover border border-neutral-300 dark:border-neutral-600"
                             />
                             <div>
                                 <div className="text-sm font-semibold text-neutral-800 dark:text-white">

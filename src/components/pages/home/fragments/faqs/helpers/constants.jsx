@@ -1,56 +1,56 @@
-import { QrCode, Smartphone, Zap, Clock, ShieldCheck, HelpCircle } from "lucide-react";
+import { MapPin, Smartphone, Zap, IndianRupee, ShieldCheck, HelpCircle } from "lucide-react";
 
 export const FAQS = [
     {
-        question: "What is GetRepeat?",
+        question: "What is HRBook.in?",
         answer: (
             <>
-                GetRepeat is a seamless, <span className="text-primary font-semibold">QR-code based dining experience</span> designed for restaurants. It allows customers to scan, order, and pay directly from their phones <span className="text-primary font-semibold">without downloading an app</span>, while helping you build customer loyalty and drive repeat visits.
+                HRBook.in is an all-in-one <span className="text-primary font-semibold">HR management and attendance platform</span> built for modern teams. It combines GPS &amp; selfie check-ins, shift scheduling, leave approvals, and automated payroll in one simple dashboard.
             </>
         ),
         icon: Smartphone
     },
     {
-        question: "Do my customers need to download an app?",
+        question: "How does GPS & selfie attendance prevent proxy punching?",
         answer: (
             <>
-                <span className="text-primary font-semibold">No, they don't!</span> The entire experience works directly in their mobile browser. They just scan the QR code on the table, view the digital menu, place their order, and pay seamlessly.
+                Employees clock in from their phone only when inside your <span className="text-primary font-semibold">configured geo-fence radius</span>, paired with a live selfie timestamp — eliminating buddy punching for both office and field teams.
             </>
         ),
-        icon: QrCode
+        icon: MapPin
     },
     {
-        question: "How fast is the setup process?",
+        question: "How fast can we set up our company on HRBook?",
         answer: (
             <>
-                You can get your restaurant up and running with GetRepeat in <span className="text-primary font-semibold">less than 24 hours</span>. Just upload your menu, generate the QR codes for your tables, and you're ready to start taking orders.
+                You can go live in <span className="text-primary font-semibold">under 5 minutes</span>. Upload your employee list via Excel, set your shift timings and leave policies, and invite your team with a single link.
             </>
         ),
         icon: Zap
     },
     {
-        question: "Does it integrate with my existing POS system?",
+        question: "Does HRBook handle Indian payroll and PF/ESI compliance?",
         answer: (
             <>
-                <span className="text-primary font-semibold">Yes</span>, GetRepeat is designed to work alongside most modern POS systems. Orders are sent directly to your kitchen display or printer, ensuring smooth operations.
+                <span className="text-primary font-semibold">Yes!</span> Attendance, late marks, overtime, and approved leaves flow directly into payroll, with built-in support for PF, ESI, Professional Tax, TDS, and downloadable PDF payslips.
             </>
         ),
-        icon: Clock
+        icon: IndianRupee
     },
     {
-        question: "Is customer data secure?",
+        question: "Is our employee and payroll data secure?",
         answer: (
             <>
-                <span className="text-primary font-semibold">Absolutely.</span> We use industry-standard encryption to protect all customer and payment data. We do not sell data to third parties.
+                <span className="text-primary font-semibold">Absolutely.</span> All employee records, selfies, and salary data are encrypted in transit and at rest with strict role-based access controls.
             </>
         ),
         icon: ShieldCheck
     },
     {
-        question: "What if I need help or technical support?",
+        question: "What support is included if we need help migrating?",
         answer: (
             <>
-                We offer <span className="text-primary font-semibold">24/7 dedicated support</span> for all our restaurant partners. You can reach out to us via email, phone, or live chat anytime you need assistance.
+                Every plan includes <span className="text-primary font-semibold">dedicated onboarding assistance</span> plus responsive email, chat, and phone support to help you import employee data and configure policies.
             </>
         ),
         icon: HelpCircle

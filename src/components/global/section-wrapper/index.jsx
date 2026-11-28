@@ -7,7 +7,7 @@ export default function SectionWrapper({ id = "", title, children }) {
     return (
         <section
             id={id}
-            className="relative overflow-hidden py-12 bg-zinc-50 dark:bg-[#0A0A0A]"
+            className="relative overflow-hidden py-14 md:py-20 scroll-mt-6 bg-zinc-50/60 dark:bg-[#0A0A0A]"
         >
             <GridPattern
                 width={40}
@@ -16,17 +16,17 @@ export default function SectionWrapper({ id = "", title, children }) {
                 y={-1}
                 strokeDasharray={"4 2"}
                 className={cn(
-                    "absolute inset-0 h-full w-full stroke-emerald-600/30 fill-emerald-600/30 dark:stroke-emerald-400/30 dark:fill-emerald-400/30 z-0",
-                    "[mask-image:linear-gradient(to_bottom,white,transparent_40%)]",
+                    "absolute inset-0 h-full w-full stroke-gray-300/35 fill-gray-300/35 dark:stroke-gray-800/50 dark:fill-gray-800/50 z-0",
+                    "[mask-image:linear-gradient(to_bottom,white,transparent_50%)]",
                 )}
             />
 
-            <div className="container relative mx-auto w-[95%] max-w-6xl px-3">
+            <div className="container relative mx-auto w-full max-w-6xl px-4 sm:px-6">
                 <motion.div
-                    initial={{ opacity: 0, y: 40 }}
+                    initial={{ opacity: 0, y: 24 }}
                     whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true, margin: "200px" }}
-                    className="mx-auto mb-12 max-w-3xl text-center"
+                    viewport={{ once: true, margin: "-60px" }}
+                    className="mx-auto mb-10 md:mb-12 max-w-3xl text-center"
                 >
                     {title}
                 </motion.div>

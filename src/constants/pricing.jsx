@@ -1,52 +1,52 @@
 export const PRICING_DATA = [
     {
-        id: "1-month",
-        title: "Monthly Plan",
-        description: "Perfect for testing the waters.",
+        id: "starter",
+        title: "Starter",
+        description: "Ideal for small teams moving off manual registers.",
         price: 999,
         duration: "month",
-        billingCycle: "Billed every month",
+        billingCycle: "Billed monthly • Up to 25 employees",
         isPopular: false,
         features: [
-            "Unlimited QR Code Scans",
-            "Real-time Analytics Dashboard",
-            "Digital Menu Management",
-            "Standard Customer Support",
-            "Standard QR Designs"
+            "GPS & Selfie Attendance",
+            "Shift & Roster Management",
+            "Leave & Holiday Tracker",
+            "Daily WhatsApp / Email Reports",
+            "Employee Mobile App (iOS & Android)"
         ]
     },
     {
-        id: "3-month",
-        title: "Quarterly Plan",
-        description: "Great balance of commitment and value.",
-        price: 1499,
-        duration: "3 months",
-        billingCycle: "Billed every 3 months (₹499/mo equivalent)",
+        id: "growth",
+        title: "Growth",
+        description: "Complete attendance & automated payroll for growing companies.",
+        price: 2499,
+        duration: "month",
+        billingCycle: "Billed monthly • Up to 100 employees",
         isPopular: true,
         badge: "Most Popular",
         features: [
-            "Everything in Monthly",
-            "Advanced Customer Insights",
-            "Priority Email Support",
-            "Custom Branded QR Codes",
-            "Marketing Toolkit Access"
+            "Everything in Starter",
+            "1-Click Automated Payroll",
+            "PF, ESI, PT & TDS Compliance",
+            "Biometric Device Integration",
+            "Multi-Branch Geo-Fencing"
         ]
     },
     {
-        id: "1-year",
-        title: "Annual Plan",
-        description: "Maximum savings for established restaurants.",
-        price: 3999,
-        duration: "year",
-        billingCycle: "Billed annually (₹333/mo equivalent)",
+        id: "enterprise",
+        title: "Enterprise",
+        description: "Tailored workflows & priority support for large workforces.",
+        price: 5999,
+        duration: "month",
+        billingCycle: "Billed monthly • Unlimited employees",
         isPopular: false,
         badge: "Best Value",
         features: [
-            "Everything in Quarterly",
+            "Everything in Growth",
+            "Custom Approval Workflows",
             "Dedicated Account Manager",
-            "24/7 Phone & Priority Support",
-            "API Access & Integrations",
-            "Free Hardware Replacements"
+            "REST API & Tally / ERP Sync",
+            "24/7 Priority Phone Support"
         ]
     }
 ];
@@ -54,18 +54,18 @@ export const PRICING_DATA = [
 export const PRICING_FAQ = [
     {
         question: "Are there any hidden fees or setup costs?",
-        answer: "No, we believe in complete transparency. The price you see is the price you pay. There are no setup fees, hidden charges, or per-scan limits."
+        answer: "No, we believe in complete transparency. The price you see is the price you pay — no setup fees, no hardware lock-in, and no per-punch charges."
     },
     {
-        question: "Can I switch plans later?",
-        answer: "Yes! You can upgrade your plan at any time to take advantage of longer-term savings. The unused portion of your current plan will be prorated towards your new plan."
+        question: "Can I switch plans as my team grows?",
+        answer: "Yes! You can upgrade or downgrade your plan anytime from your HRBook dashboard. Unused days are automatically prorated."
     },
     {
-        question: "What happens to my QR codes if I cancel?",
-        answer: "If you decide to cancel, your QR codes will remain active until the end of your current billing cycle. After that, they will safely deactivate."
+        question: "Does HRBook work with existing biometric machines?",
+        answer: "Yes, our Growth and Enterprise plans sync seamlessly with popular biometric devices alongside mobile GPS and selfie check-ins."
     },
     {
-        question: "Do you offer refunds?",
-        answer: "Yes, we offer a 7-day money-back guarantee for first-time subscribers. If you're not completely satisfied, just let us know within the first week for a full refund."
+        question: "Do you offer a free trial or refund?",
+        answer: "Every plan includes a 14-day free trial with full features, plus a 7-day money-back guarantee on your first paid billing cycle."
     }
 ];

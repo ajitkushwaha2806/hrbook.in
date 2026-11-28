@@ -17,15 +17,15 @@ export default function Header() {
     }, [isOpen]);
 
     return (
-        <header className="absolute top-4 left-1/2 -translate-x-1/2 z-50 w-[95%] max-w-6xl px-3 rounded-xl backdrop-blur-md bg-white/70 dark:bg-zinc-950/50 border border-gray-200 dark:border-zinc-800 shadow-lg transition-all duration-300">
-            <div className="flex items-center justify-between py-3">
-                <Link href="/" className="group flex items-center gap-2.5">
+        <header className="absolute top-4 left-1/2 -translate-x-1/2 z-50 w-[95%] max-w-6xl px-4 rounded-md backdrop-blur-md bg-white/85 dark:bg-zinc-950/75 border border-gray-200/80 dark:border-zinc-800 shadow-sm transition-all duration-300">
+            <div className="flex items-center justify-between py-2.5">
+                <Link href="/" className="group flex items-center">
                     <Image
-                        src="/assets/logo/getrepeat-logo.png"
-                        alt="Get Repeat"
-                        width={140}
-                        height={40}
-                        className="w-32 md:w-40 h-auto"
+                        src="/assets/logo/hrbook-logo-wide.png"
+                        alt="HRBook.in — Attendance. Payroll. HR."
+                        width={512}
+                        height={200}
+                        className="h-10 sm:h-11 w-auto rounded-md shadow-sm group-hover:opacity-95 transition-opacity"
                         priority
                     />
                 </Link>
@@ -50,12 +50,12 @@ export default function Header() {
 
                 <div className="flex items-center gap-3 md:gap-4">
                     <div className="hidden md:flex items-center gap-4">
-                        <AnimatedThemeToggler className="p-2 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700 transition-all focus:outline-none" />
+                        <AnimatedThemeToggler className="p-2 rounded-md bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700 transition-all focus:outline-none" />
                         <GetStartedButton />
                     </div>
 
                     <div className="flex items-center gap-3 md:hidden">
-                        <AnimatedThemeToggler className="p-2 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700 transition-all focus:outline-none" />
+                        <AnimatedThemeToggler className="p-2 rounded-md bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700 transition-all focus:outline-none" />
                         <button
                             onClick={() => setIsOpen(!isOpen)}
                             className="text-gray-800 dark:text-white p-1 focus:outline-none"
@@ -68,19 +68,21 @@ export default function Header() {
 
             {isOpen && (
                 <div
-                    className="md:hidden px-4 pb-4 pt-1 space-y-2 border-t border-gray-200 dark:border-gray-800 animate-in fade-in slide-in-from-top-2 duration-300"
+                    className="md:hidden pb-4 pt-2 space-y-2 border-t border-gray-200 dark:border-gray-800 animate-in fade-in slide-in-from-top-2 duration-300"
                 >
                     {navMobileLinks?.map((link, i) => (
                         <Link
                             key={i}
                             href={link.href}
-                            className="block text-gray-800 dark:text-gray-100 py-2 border-b border-gray-100 dark:border-gray-700 text-sm font-medium"
+                            className="block text-gray-800 dark:text-gray-100 py-2 px-1 border-b border-gray-100 dark:border-gray-800 text-sm font-medium hover:text-primary transition-colors"
                             onClick={() => setIsOpen(false)}
                         >
                             {link.title}
                         </Link>
                     ))}
-                    <GetStartedButton />
+                    <div className="pt-2">
+                        <GetStartedButton className="w-full justify-center" />
+                    </div>
                 </div>
             )}
         </header>
@@ -88,8 +90,8 @@ export default function Header() {
 }
 
 
-export const GetStartedButton = () => {
+export const GetStartedButton = ({ className = "" }) => {
     return (
-        <Button text="Get Started" variant="primary" href="/register" size="sm" icon={{ icon: Rocket, position: "start" }} />
+        <Button text="Start Free Trial" variant="primary" href="#pricing" size="sm" icon={{ icon: Rocket, position: "start" }} className={className} />
     )
 }

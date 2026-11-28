@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { FOOTER_LINKS, FOOTER_ANIMATION } from "./helpers/constant"
 
 const WEBSITE_NAME =
-    process.env.NEXT_PUBLIC_BUSINESS_NAME;
+    process.env.NEXT_PUBLIC_BUSINESS_NAME || "HRBook.in";
 
 export default function Footer() {
     const currentYear = new Date().getFullYear();
@@ -12,7 +12,7 @@ export default function Footer() {
     return (
         <motion.footer
             {...FOOTER_ANIMATION}
-            className="w-full bg-gray-50 border-t border-gray-200 dark:border-gray-800 py-6 text-sm text-gray-600 dark:text-gray-400"
+            className="w-full bg-gray-50 dark:bg-zinc-950/70 border-t border-gray-200 dark:border-gray-800 py-8 text-sm text-gray-600 dark:text-gray-400"
         >
             <div className="mx-auto w-[95%] max-w-6xl px-3 flex flex-col md:flex-row items-center justify-between gap-4">
                 <p className="text-center md:text-left">

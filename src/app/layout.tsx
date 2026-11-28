@@ -4,7 +4,6 @@ import type { Metadata } from "next";
 import Header from "@/components/global/header";
 import Footer from "@/components/global/footer";
 import { Poppins } from "next/font/google";
-import ChatWidget from "@/components/global/chat-widget";
 
 const poppins = Poppins({
   weight: ["300", "400", "500", "600", "700", "800"],
@@ -13,8 +12,12 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Get Repeat",
-  description: "Get Repeat App",
+  title: "HRBook.in — Modern HR Management & Attendance Software",
+  description:
+    "All-in-one HR management, GPS & selfie attendance tracking, shift scheduling, leave approvals, and automated payroll for growing teams.",
+  icons: {
+    icon: "/assets/logo/hrbook-logo.png",
+  },
 };
 
 export default function RootLayout({
@@ -31,7 +34,6 @@ export default function RootLayout({
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
-        <ChatWidget />
       </body>
     </html>
   );

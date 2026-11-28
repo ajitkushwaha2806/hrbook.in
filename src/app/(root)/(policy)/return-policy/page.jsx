@@ -2,8 +2,8 @@ import Template from "@/components/global/template";
 import { RETURN_POLICY_DATA } from "@/constants/policies";
 
 export const metadata = {
-    title: "Return Policy | GetRepeat",
-    description: "Return policy for GetRepeat physical materials and hardware.",
+    title: "Return Policy | HRBook",
+    description: "Return policy for HRBook physical materials and hardware.",
 };
 
 export default function ReturnPolicyPage() {

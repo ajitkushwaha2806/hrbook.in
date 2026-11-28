@@ -1,12 +1,12 @@
 export const COMPANY_INFO = {
-    name: "GetRepeat",
+    name: "HRBook",
     emails: {
-        support: "support@getrepeat.in",
-        legal: "legal@getrepeat.in",
-        billing: "billing@getrepeat.in",
-        sales: "sales@getrepeat.in",
-        partners: "partners@getrepeat.in",
-        privacy: "privacy@getrepeat.in"
+        support: "support@hrbook.in",
+        legal: "legal@hrbook.in",
+        billing: "billing@hrbook.in",
+        sales: "sales@hrbook.in",
+        partners: "partners@hrbook.in",
+        privacy: "privacy@hrbook.in"
     }
 };
 
@@ -66,7 +66,7 @@ export const SHIPPING_POLICY_DATA = {
         description: "Our support team is here to assist you with any questions regarding physical material delivery.",
         content: (
             <p className="mb-4">
-                If your physical materials haven't arrived within the expected timeframe, or if you need to request replacement QR codes, please contact us at{" "}
+                If your physical materials haven&apos;t arrived within the expected timeframe, or if you need to request replacement QR codes, please contact us at{" "}
                 <a
                     href={`mailto:${COMPANY_INFO.emails.support}`}
                     className="text-primary hover:text-primary/80 font-medium hover:underline underline-offset-2 transition-colors"
@@ -193,7 +193,7 @@ export const REFUND_POLICY_DATA = {
                 </p>
                 <a
                     href={`mailto:${COMPANY_INFO.emails.billing}`}
-                    className="inline-flex justify-center items-center px-6 py-3 bg-primary text-white font-medium rounded-xl hover:bg-primary/90 transition-colors shadow-lg shadow-primary/20"
+                    className="inline-flex justify-center items-center px-6 py-3 bg-primary text-white font-medium rounded-md hover:bg-primary/90 transition-colors shadow-lg shadow-primary/20"
                 >
                     Contact Billing Support
                 </a>
@@ -239,7 +239,7 @@ export const RETURN_POLICY_DATA = {
                 </p>
                 <a
                     href={`mailto:${COMPANY_INFO.emails.support}`}
-                    className="inline-flex justify-center items-center px-6 py-3 bg-primary text-white font-medium rounded-xl hover:bg-primary/90 transition-colors shadow-lg shadow-primary/20"
+                    className="inline-flex justify-center items-center px-6 py-3 bg-primary text-white font-medium rounded-md hover:bg-primary/90 transition-colors shadow-lg shadow-primary/20"
                 >
                     Contact Support
                 </a>
@@ -412,13 +412,13 @@ export const CONTACT_PAGE_DATA = {
             <div className="flex flex-col sm:flex-row gap-4 mt-2">
                 <a
                     href={`mailto:${COMPANY_INFO.emails.support}`}
-                    className="inline-flex justify-center items-center px-6 py-3 bg-primary text-white font-medium rounded-xl hover:bg-primary/90 transition-colors shadow-lg shadow-primary/20"
+                    className="inline-flex justify-center items-center px-6 py-3 bg-primary text-white font-medium rounded-md hover:bg-primary/90 transition-colors shadow-lg shadow-primary/20"
                 >
                     Email Support
                 </a>
                 <a
                     href={`mailto:${COMPANY_INFO.emails.sales}`}
-                    className="inline-flex justify-center items-center px-6 py-3 bg-white dark:bg-neutral-800 text-neutral-800 dark:text-white font-medium rounded-xl border border-neutral-200 dark:border-neutral-700 hover:bg-neutral-50 dark:hover:bg-neutral-700 transition-colors"
+                    className="inline-flex justify-center items-center px-6 py-3 bg-white dark:bg-neutral-800 text-neutral-800 dark:text-white font-medium rounded-md border border-neutral-200 dark:border-neutral-700 hover:bg-neutral-50 dark:hover:bg-neutral-700 transition-colors"
                 >
                     Contact Sales
                 </a>

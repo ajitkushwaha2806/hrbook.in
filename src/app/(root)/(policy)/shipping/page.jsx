@@ -1,8 +1,8 @@
 import Template from "@/components/global/template";
 
 export const metadata = {
-    title: "Shipping Policy | GetRepeat",
-    description: "Shipping and delivery policy for GetRepeat physical materials.",
+    title: "Shipping Policy | HRBook",
+    description: "Shipping and delivery policy for HRBook physical materials.",
 };
 
 import { SHIPPING_POLICY_DATA } from "@/constants/policies";

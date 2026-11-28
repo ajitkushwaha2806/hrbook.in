@@ -1,8 +1,8 @@
 import Template from "@/components/global/template";
 
 export const metadata = {
-    title: "Terms and Conditions | GetRepeat",
-    description: "Terms and conditions for using GetRepeat.",
+    title: "Terms and Conditions | HRBook",
+    description: "Terms and conditions for using HRBook.",
 };
 
 import { TERMS_CONDITIONS_DATA } from "@/constants/policies";

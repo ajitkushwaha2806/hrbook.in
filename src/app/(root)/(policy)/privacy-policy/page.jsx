@@ -1,8 +1,8 @@
 import Template from "@/components/global/template";
 
 export const metadata = {
-    title: "Privacy Policy | GetRepeat",
-    description: "Privacy policy for GetRepeat data handling and usage.",
+    title: "Privacy Policy | HRBook",
+    description: "Privacy policy for HRBook data handling and usage.",
 };
 
 import { PRIVACY_POLICY_DATA } from "@/constants/policies";
