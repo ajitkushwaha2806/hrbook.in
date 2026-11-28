@@ -9,7 +9,6 @@ import SectionWrapper from "@/components/global/section-wrapper";
 
 const Template = ({ title = "", heading = "", description = "", ctaDescription = "", ctaLink = "#", ctaButton = "", infoData = [], contactData }) => {
     const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://hrbook.in";
-    const appUrl = process.env.NEXT_PUBLIC_USER_APP_URL || "https://app.hrbook.in";
     const pageUrl = `${baseUrl}${ctaLink || ""}`;
 
     return (
@@ -23,7 +22,7 @@ const Template = ({ title = "", heading = "", description = "", ctaDescription =
                 <meta property="og:description" content={description} />
                 <meta property="og:url" content={pageUrl} />
                 <meta property="og:type" content="website" />
-                <meta property="og:image" content={`${appUrl}/logo.png`} />
+                <meta property="og:image" content={`${baseUrl}/assets/logo/hrbook-logo.png`} />
 
                 <script
                     type="application/ld+json"
