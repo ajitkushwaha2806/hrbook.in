@@ -49,10 +49,10 @@ export default function ContactCard({ contactData = [] }) {
                             schedule a custom demo, or need help migrating your team,
                             we&apos;re listening. Reach out to our support team anytime at{" "}
                             <a
-                                href="mailto:support@hrbook.in"
+                                href="mailto:hrbook.payroll@gmail.com"
                                 className="text-primary hover:text-primary/80 font-medium hover:underline underline-offset-2 transition-colors"
                             >
-                                support@hrbook.in
+                                hrbook.payroll@gmail.com
                             </a>
                             .
                         </p>

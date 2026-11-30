@@ -80,7 +80,7 @@ export default function PricingCard({ plan, index, billing = "monthly", onSelect
                         : "bg-neutral-100 dark:bg-neutral-800 text-neutral-900 dark:text-white hover:bg-neutral-200 dark:hover:bg-neutral-700"
                 )}
             >
-                Start 14-Day Free Trial
+                Start 7-Day Trial – ₹9
             </button>
         </motion.div>
     );

@@ -55,7 +55,7 @@ export const Hero = () => {
                             className="w-full sm:w-auto font-semibold rounded-md shadow-lg shadow-primary/25 hover:shadow-primary/40 hover:-translate-y-0.5 transition-all flex justify-center px-6 sm:px-8 text-sm sm:text-base whitespace-nowrap"
                         />
                         <Button
-                            text="Book a Live Demo"
+                            text="Get Started"
                             variant="secondary"
                             size="lg"
                             href="/contact"

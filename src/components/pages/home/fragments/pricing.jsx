@@ -25,9 +25,30 @@ export default function PricingSection() {
                         <h2 className="text-4xl md:text-5xl font-extrabold text-neutral-900 dark:text-white tracking-tight mb-6">
                             Simple, transparent <AccentText>pricing</AccentText>
                         </h2>
-                        <p className="text-lg text-neutral-600 dark:text-neutral-400 mb-8 max-w-2xl mx-auto">
-                            Choose the right plan for your team size. Start with a 14-day free trial — no hidden fees.
+                        <p className="text-lg text-neutral-600 dark:text-neutral-400 mb-6 max-w-2xl mx-auto">
+                            Choose the right plan for your team size. Start with a 7-day trial at just ₹9 — no hidden fees.
                         </p>
+
+                        {/* 7-Day Trial at ₹9 Highlight Banner */}
+                        <div className="mb-8 flex justify-center">
+                            <button
+                                type="button"
+                                onClick={() =>
+                                    handleSelectPlan({
+                                        id: "trial-9",
+                                        title: "7-Day Trial",
+                                        trialPrice: 9,
+                                        trialDays: 7,
+                                    })
+                                }
+                                className="inline-flex flex-wrap items-center justify-center gap-2.5 px-5 py-2.5 rounded-md bg-primary text-white text-sm font-bold shadow-lg shadow-primary/25 hover:bg-[#d8573a] transition-all cursor-pointer"
+                            >
+                                <span>Start 7-Day Trial at just ₹9</span>
+                                <span className="px-2 py-0.5 rounded-sm bg-white/20 text-xs font-extrabold">
+                                    Full Access
+                                </span>
+                            </button>
+                        </div>
 
                         {/* Monthly / Annual Billing Toggle */}
                         <div className="inline-flex items-center p-1 rounded-md bg-neutral-100 dark:bg-zinc-900 border border-neutral-200 dark:border-zinc-800 mb-6">

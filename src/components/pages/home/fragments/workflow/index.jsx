@@ -111,7 +111,7 @@ export default function WorkflowSection() {
                             className="w-full sm:w-auto rounded-md font-semibold shadow-lg shadow-primary/30 justify-center whitespace-nowrap px-6 py-3 text-sm sm:text-base"
                         />
                         <Button
-                            text="Book a Demo"
+                            text="Get Started"
                             variant="secondary"
                             size="md"
                             href="/contact"

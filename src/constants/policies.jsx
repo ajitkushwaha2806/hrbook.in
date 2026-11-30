@@ -1,12 +1,12 @@
 export const COMPANY_INFO = {
     name: "HRBook",
     emails: {
-        support: "support@hrbook.in",
-        legal: "legal@hrbook.in",
-        billing: "billing@hrbook.in",
-        sales: "sales@hrbook.in",
-        partners: "partners@hrbook.in",
-        privacy: "privacy@hrbook.in"
+        support: "hrbook.payroll@gmail.com",
+        legal: "hrbook.payroll@gmail.com",
+        billing: "hrbook.payroll@gmail.com",
+        sales: "hrbook.payroll@gmail.com",
+        partners: "hrbook.payroll@gmail.com",
+        privacy: "hrbook.payroll@gmail.com"
     }
 };
 

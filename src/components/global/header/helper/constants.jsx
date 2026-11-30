@@ -1,6 +1,7 @@
 export const navLinks = [
     { title: "Features", href: "#features" },
     { title: "How it Works", href: "#workflow" },
+    { title: "Tutorials", href: "#tutorials" },
     { title: "Pricing", href: "#pricing" },
     { title: "Reviews", href: "#reviews" },
     { title: "FAQs", href: "#faqs" },
@@ -9,6 +10,7 @@ export const navLinks = [
 export const navMobileLinks = [
     { title: "Features", href: "#features" },
     { title: "How it Works", href: "#workflow" },
+    { title: "Tutorials", href: "#tutorials" },
     { title: "Pricing", href: "#pricing" },
     { title: "Reviews", href: "#reviews" },
     { title: "FAQs", href: "#faqs" },

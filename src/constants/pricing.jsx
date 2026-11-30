@@ -12,7 +12,7 @@ export const PRICING_DATA = [
             "Shift & Roster Management",
             "Leave & Holiday Tracker",
             "Daily WhatsApp / Email Reports",
-            "Employee Mobile App (iOS & Android)"
+            "Employee App (Web & Android)"
         ]
     },
     {
